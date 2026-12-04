@@ -1,7 +1,7 @@
 {
   "Boomer Bob": {
     "return_pct": 0.6,
-    "vs_sp500": 0.01,
+    "vs_sp500": 0.02,
     "wins": 48,
     "losses": 36,
     "best_pick": "MSFT (24.7%)",
@@ -17,7 +17,7 @@
   },
   "Momentum Mike": {
     "return_pct": -0.02,
-    "vs_sp500": -0.6,
+    "vs_sp500": -0.59,
     "wins": 37,
     "losses": 32,
     "best_pick": "CRM (21.9%)",
@@ -33,7 +33,7 @@
   },
   "Reddit Rita": {
     "return_pct": 0.45,
-    "vs_sp500": -0.14,
+    "vs_sp500": -0.13,
     "wins": 48,
     "losses": 33,
     "best_pick": "KLAC (13.3%)",
@@ -41,7 +41,7 @@
   },
   "Rick RF": {
     "return_pct": 0.96,
-    "vs_sp500": 0.37,
+    "vs_sp500": 0.38,
     "wins": 54,
     "losses": 27,
     "best_pick": "KLAC (21.7%)",
