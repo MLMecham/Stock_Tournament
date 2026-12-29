@@ -1,47 +1,47 @@
 {
   "Boomer Bob": {
-    "return_pct": 0.37,
-    "vs_sp500": -0.68,
-    "wins": 50,
+    "return_pct": 0.42,
+    "vs_sp500": -0.41,
+    "wins": 53,
     "losses": 43,
     "best_pick": "MSFT (24.7%)",
     "worst_pick": "MSFT (-13.0%)"
   },
   "Claude": {
-    "return_pct": 0.28,
-    "vs_sp500": -0.77,
-    "wins": 48,
-    "losses": 45,
+    "return_pct": 0.33,
+    "vs_sp500": -0.5,
+    "wins": 50,
+    "losses": 46,
     "best_pick": "MU (24.6%)",
     "worst_pick": "NOW (-21.3%)"
   },
   "Momentum Mike": {
-    "return_pct": 0.33,
-    "vs_sp500": -0.72,
-    "wins": 42,
+    "return_pct": 0.35,
+    "vs_sp500": -0.47,
+    "wins": 45,
     "losses": 36,
     "best_pick": "CRM (21.9%)",
     "worst_pick": "AMAT (-17.0%)"
   },
   "Random Randy": {
-    "return_pct": -0.32,
-    "vs_sp500": -1.37,
-    "wins": 45,
+    "return_pct": -0.23,
+    "vs_sp500": -1.05,
+    "wins": 48,
     "losses": 45,
     "best_pick": "VLO (11.5%)",
     "worst_pick": "INTU (-25.2%)"
   },
   "Reddit Rita": {
-    "return_pct": 0.21,
-    "vs_sp500": -0.84,
-    "wins": 52,
-    "losses": 38,
+    "return_pct": 0.22,
+    "vs_sp500": -0.61,
+    "wins": 54,
+    "losses": 39,
     "best_pick": "KLAC (13.3%)",
     "worst_pick": "CRM (-16.9%)"
   },
   "Rick RF": {
     "return_pct": 0.86,
-    "vs_sp500": -0.19,
+    "vs_sp500": 0.03,
     "wins": 58,
     "losses": 32,
     "best_pick": "KLAC (21.7%)",
